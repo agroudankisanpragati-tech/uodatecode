@@ -354,7 +354,7 @@ export function AdminProvider({ children }: { children: React.ReactNode }) {
       const response = await fetchWithTimeout(`${API_BASE}/auth/login`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, password }),
+        body: JSON.stringify({ email, password, role: 'admin' }),
       }, 10000).catch((networkErr: Error) => {
         console.error('[Admin Login] Network error:', networkErr);
         throw new Error(

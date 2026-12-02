@@ -1,58 +1,58 @@
 {
   "status": "READY",
-  "timestamp": "2026-07-15T14:40:15.101441+00:00",
-  "elapsed_ms": 7919.12,
-  "total_checks": 25,
-  "passed": 21,
-  "warnings": 4,
+  "timestamp": "2026-12-02T06:17:50.393654+00:00",
+  "elapsed_ms": 9132.78,
+  "total_checks": 27,
+  "passed": 25,
+  "warnings": 2,
   "errors": 0,
   "checks": [
     {
       "name": "python_version",
       "passed": true,
-      "message": "Python 3.13 — OK",
+      "message": "Python 3.12 — OK",
       "critical": false,
       "status": "PASS"
     },
     {
       "name": "env_file",
       "passed": true,
-      "message": "C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\.env",
+      "message": "/root/companycode/Ai/.env",
       "critical": false,
       "status": "PASS"
     },
     {
       "name": "logs_dir",
       "passed": true,
-      "message": "C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\pragati_ai_controller\\logs",
+      "message": "/root/companycode/Ai/pragati_ai_controller/logs",
       "critical": false,
       "status": "PASS"
     },
     {
       "name": "outputs_dir",
       "passed": true,
-      "message": "C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\pragati_ai_controller\\outputs",
+      "message": "/root/companycode/Ai/pragati_ai_controller/outputs",
       "critical": false,
       "status": "PASS"
     },
     {
       "name": "memory_dir",
       "passed": true,
-      "message": "C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\pragati_ai_controller\\outputs\\memory",
+      "message": "/root/companycode/Ai/pragati_ai_controller/outputs/memory",
       "critical": false,
       "status": "PASS"
     },
     {
       "name": "configs_dir",
       "passed": true,
-      "message": "C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\pragati_ai_controller\\configs",
+      "message": "/root/companycode/Ai/pragati_ai_controller/configs",
       "critical": false,
       "status": "PASS"
     },
     {
       "name": "yolo_weights",
       "passed": true,
-      "message": "C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\weights\\checkpoints\\best.pt",
+      "message": "/root/companycode/Ai/weights/checkpoints/best.pt",
       "critical": false,
       "status": "PASS"
     },
@@ -71,6 +71,20 @@
       "status": "PASS"
     },
     {
+      "name": "session_store",
+      "passed": true,
+      "message": "SessionStore read/write OK",
+      "critical": false,
+      "status": "PASS"
+    },
+    {
+      "name": "context_resolver",
+      "passed": true,
+      "message": "ContextResolver OK",
+      "critical": false,
+      "status": "PASS"
+    },
+    {
       "name": "voice_model",
       "passed": true,
       "message": "piper.exe + 1 voice model(s) found",
@@ -80,28 +94,28 @@
     {
       "name": "stt_model",
       "passed": false,
-      "message": "No STT model in C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\speech_to_text\\models\\faster_whisper — will auto-download on first use",
+      "message": "No STT model in /root/companycode/Ai/speech_to_text/models/faster_whisper — will auto-download on first use",
       "critical": false,
       "status": "WARN"
     },
     {
       "name": "knowledge_base",
       "passed": true,
-      "message": "Knowledge base directory found: C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\knowledge_base",
+      "message": "Knowledge base directory found: /root/companycode/Ai/knowledge_base",
       "critical": false,
       "status": "PASS"
     },
     {
       "name": "dataset_index",
       "passed": true,
-      "message": "C:\\Users\\mohit\\OneDrive\\Desktop\\New folder (2)\\companycode\\Ai\\outputs\\dataset_index.json",
+      "message": "/root/companycode/Ai/outputs/dataset_index.json",
       "critical": false,
       "status": "PASS"
     },
     {
       "name": "mongodb",
       "passed": false,
-      "message": "pymongo not installed",
+      "message": "Connection failed: localhost:27017: [Errno 111] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 3.0s, Topology Description: <TopologyDescription id: 6b0fb8082d6824e3818d6b5c, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>",
       "critical": false,
       "status": "WARN"
     },
@@ -121,10 +135,10 @@
     },
     {
       "name": "import_faster_whisper",
-      "passed": false,
-      "message": "faster_whisper not installed — pip install faster_whisper",
+      "passed": true,
+      "message": "faster_whisper available",
       "critical": false,
-      "status": "WARN"
+      "status": "PASS"
     },
     {
       "name": "import_sklearn",
@@ -170,10 +184,10 @@
     },
     {
       "name": "import_pymongo",
-      "passed": false,
-      "message": "pymongo not installed — pip install pymongo",
+      "passed": true,
+      "message": "pymongo available",
       "critical": false,
-      "status": "WARN"
+      "status": "PASS"
     },
     {
       "name": "bridge_config",

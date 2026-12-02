@@ -31,7 +31,9 @@ const safeUser = (user: { _id: any; name: string; email: string; role: string; v
 });
 
 const normalizeRole = (role: unknown) => {
-  return role === 'shopkeeper' || role === 'vendor' ? 'vendor' : 'farmer';
+  if (role === 'admin') return 'admin';
+  if (role === 'shopkeeper' || role === 'vendor') return 'vendor';
+  return 'farmer';
 };
 
 const buildLocation = (location: unknown) => {

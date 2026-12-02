@@ -227,7 +227,7 @@ async function generatePDF(cert: any, assets: any, frontendUrl: string): Promise
   return new Promise((resolve, reject) => {
     const doc    = new PDFDocument({ size: 'A4', layout: 'landscape', margin: 0, info: {
       Title:   `Internship Certificate — ${cert.name}`,
-      Author:  'AgroUdaan Kisan Pragati LLP',
+      Author:  'Agroudan Kisan Pragati LLP',
       Subject: 'Internship Certificate',
     }});
     const stream = fs.createWriteStream(filePath);
@@ -306,7 +306,7 @@ async function generatePDF(cert: any, assets: any, frontendUrl: string): Promise
 
     // Company name — centered in header
     doc.fillColor(C.green).fontSize(19).font('Helvetica-Bold')
-       .text('AgroUdaan Kisan Pragati LLP', 90, 24, { align: 'center', width: W - 180 });
+       .text('Agroudan Kisan Pragati LLP', 90, 24, { align: 'center', width: W - 180 });
 
     // Thin gold rule under company name
     doc.moveTo(midX - 160, 48).lineTo(midX + 160, 48)
@@ -430,7 +430,7 @@ async function generatePDF(cert: any, assets: any, frontendUrl: string): Promise
     doc.fillColor(C.textMid).fontSize(7.5).font('Helvetica-Bold')
        .text('Founder & Director', sigColX, sigLineY + 4, { width: sigColW, align: 'center' });
     doc.fillColor(C.green).fontSize(7.5).font('Helvetica-Bold')
-       .text('AgroUdaan Kisan Pragati LLP', sigColX, sigLineY + 14, { width: sigColW, align: 'center' });
+       .text('Agroudan Kisan Pragati LLP', sigColX, sigLineY + 14, { width: sigColW, align: 'center' });
 
     // ── 8b. Company Seal (centre column) ────────────────────────────────────
     const sealPath = resolveAssetPath(assets?.companySeal, 'companySeal');
@@ -465,7 +465,7 @@ async function generatePDF(cert: any, assets: any, frontendUrl: string): Promise
 
     doc.fillColor(C.textFaint).fontSize(6.5).font('Helvetica')
        .text(
-         `Verify at: ${frontendUrl}/verify/certificate/${cert.certificateNumber}   ·   Certificate No: ${cert.certificateNumber}   ·   AgroUdaan Kisan Pragati LLP`,
+         `Verify at: ${frontendUrl}/verify/certificate/${cert.certificateNumber}   ·   Certificate No: ${cert.certificateNumber}   ·   Agroudan Kisan Pragati LLP`,
          28, footerY, { align: 'center', width: W - 56, characterSpacing: 0.2 }
        );
 
